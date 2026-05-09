@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "PayDolar",
+    "slug": "PayDolar",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.paydolar.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "FIREBASE_API_KEY": "AIzaSyClIyDoi8hb3_s9dBRBU9zby_vZ-QCT4DE",
+      "FIREBASE_PROJECT_ID": "fronterapay-ea6f5",
+      "FIREBASE_AUTH_DOMAIN": "fronterapay-ea6f5.firebaseapp.com",
+      "eas": {
+        "projectId": "4e446ded-ef95-4169-beae-d6ffd433b671"
+      }
+    },
+    "plugins": [
+      
+    ]
+  }
+}

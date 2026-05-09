@@ -1,0 +1,29 @@
+{
+  "cli": {
+    "version": ">= 18.11.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "preview": {
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "FIREBASE_API_KEY": "AIzaSyClIyDoi8hb3_s9dBRBU9zby_vZ-QCT4DE",
+        "FIREBASE_PROJECT_ID": "fronterapay-ea6f5",
+        "FIREBASE_AUTH_DOMAIN": "fronterapay-ea6f5.firebaseapp.com"
+      }
+    },
+    "production": {
+      "autoIncrement": true
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}
